@@ -69,7 +69,7 @@ Esses resultados se referem ao **recorte da NCM e das bases utilizadas**, não n
 3. No Colab, escolha **Ambiente de execução → Executar tudo**.
 4. Verifique as tabelas, as sete figuras e as verificações finais.
 
-A versão publicada foi executada em sessão reiniciada do Colab, sem erros relatados na execução integral. Para uma nova reprodução, é necessário manter acessíveis os arquivos e URLs de origem usados pelo notebook.
+O notebook foi executado integralmente em uma sessão reiniciada do Google Colab, sem erros, utilizando os arquivos disponibilizados no repositório.
 
 ## Limitações e interpretação responsável
 
@@ -81,10 +81,12 @@ A versão publicada foi executada em sessão reiniciada do Colab, sem erros rela
 
 ## Uso de inteligência artificial
 
-Ferramentas de IA foram utilizadas como apoio à organização do notebook, revisão de códigos, estruturação das análises e elaboração das visualizações. As sugestões foram submetidas à conferência dos resultados e à revisão crítica durante o desenvolvimento do projeto.
+Durante o desenvolvimento deste projeto, utilizei ferramentas de inteligência artificial como apoio técnico na elaboração e revisão de códigos Python, organização do notebook, construção de visualizações e identificação de possíveis inconsistências.
+
+Esse apoio também contribuiu para a revisão da estrutura e da clareza do relatório. As sugestões foram examinadas criticamente, considerando os objetivos da investigação, os resultados obtidos e os requisitos da disciplina.
+
+A escolha do tema, a definição do problema e das perguntas de pesquisa partiram do meu interesse em compreender as transformações nas importações brasileiras de óleo diesel, considerando sua relação com minha área de atuação profissional. As decisões metodológicas foram fundamentadas nas características dos dados e nas verificações realizadas. A interpretação dos resultados e a elaboração das conclusões partiram da minha análise das evidências obtidas, considerando criticamente as contribuições da IA.
 
 ---
 
-**Bruna Roedel Carvalho**  
-Pós-graduação em Ciência de Dados | PUC-Rio  
 Projeto acadêmico com dados públicos, desenvolvido a partir de um interesse profissional no setor de combustíveis.
